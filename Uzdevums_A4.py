@@ -25,7 +25,7 @@ while darbiba:    # atkarto darbibu ja uzraksta 1
     print("Mazākais skaitlis virknē ir: " + str(b))
     print("Skaitlis atkartojās " + str(atkartojas) + " reizes!")
 
-    stavoklis = str(input("Ja vēlaties turpināt darbību rakstiet 1, pretējā gadījumā 0! :"))  # prasa vai turpinat programmu
+    stavoklis = str(input("Ja vēlaties turpināt darbību rakstiet 1, pretējā gadījumā jebkuru zīmi! :"))  # prasa vai turpinat programmu
     if stavoklis == "1":
         darbiba = True
     else:
